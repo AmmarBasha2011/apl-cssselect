@@ -1,0 +1,20 @@
+{
+  "name": "cssselect",
+  "package": "cssselect",
+  "version": "1.0.0",
+  "title": "مكتبة cssselect — محددات CSS للغة APL",
+  "description": "محددات CSS. كلمات عربية للغة APL تلف حزمة cssselect.",
+  "entry": "cssselect_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cssselect"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cssselect"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cssselect"
+}
